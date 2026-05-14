@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODO App</title>
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body
+    class="bg-[#181824] text-white bg-[url('/src/bg-desktop-dark.jpg')] bg-no-repeat"
+  >
+    <div class="grid grid-cols-2 ml-100 mb-5 mt-25">
+      <h1 class="font-bold text-5xl">TODO</h1>
+      <img src="icon-sun.svg" alt="" />
+    </div>
+    <form id="todo-form" class="max-w-1/2 mx-auto">
+      <input
+        class="bg-[#25273c] px-8 py-5 rounded-xl mb-10 block w-full"
+        type="text"
+        id="search"
+        name="text"
+        placeholder="Create a new todo..."
+        autocomplete="off"
+      />
+      <button type="submit" class="hidden"></button>
+      <div id="todos" class="bg-[#25273c] rounded-xl hidden">
+        <ul>
+          <li
+            class="ml-8 px-10 py-7 border-b border-gray-400 flex items-center justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <input type="checkbox" name="activity" id="activity" />
+              <span>Complete online JavaScript course</span>
+            </div>
+            <button type="button" class="text-gray-400 hover:text-white">
+              <img src="icon-cross.svg" alt="" />
+            </button>
+          </li>
+          <li
+            class="ml-8 px-10 py-7 border-b border-gray-400 flex items-center justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <input type="checkbox" name="activity" id="activity" />
+              <span>Jog around the park 3x</span>
+            </div>
+            <button type="button" class="text-gray-400 hover:text-white">
+              <img src="icon-cross.svg" alt="" />
+            </button>
+          </li>
+          <li
+            class="ml-8 px-10 py-7 border-b border-gray-400 flex items-center justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <input type="checkbox" name="activity" id="activity" />
+              <span>10 minutes meditation</span>
+            </div>
+            <button type="button" class="text-gray-400 hover:text-white">
+              <img src="icon-cross.svg" alt="" />
+            </button>
+          </li>
+          <li
+            class="ml-8 px-10 py-7 border-b border-gray-400 flex items-center justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <input type="checkbox" name="activity" id="activity" />
+              <span>Read for one hour</span>
+            </div>
+            <button type="button" class="text-gray-400 hover:text-white">
+              <img src="icon-cross.svg" alt="" />
+            </button>
+          </li>
+          <li
+            class="ml-8 px-10 py-7 border-b border-gray-400 flex items-center justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <input type="checkbox" name="activity" id="activity" />
+              <span>Pick up groceries</span>
+            </div>
+            <button type="button" class="text-gray-400 hover:text-white">
+              <img src="icon-cross.svg" alt="" />
+            </button>
+          </li>
+          <li
+            class="ml-8 px-10 py-7 border-b border-gray-400 flex items-center justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <input type="checkbox" name="activity" id="activity" />
+              <span>Complete a Todo App on Frontend Mentor</span>
+            </div>
+            <button type="button" class="text-gray-400 hover:text-white">
+              <img src="icon-cross.svg" alt="" />
+            </button>
+          </li>
+        </ul>
+        <div class="grid grid-cols-5 gap-4 px-8 py-5 text-sm text-gray-300">
+          <p><span id="counter">5</span> items left</p>
+          <button
+            type="button"
+            data-filter="all"
+            class="filter-btn text-cyan-400"
+          >
+            All
+          </button>
+          <button type="button" data-filter="active" class="filter-btn">
+            Active
+          </button>
+          <button type="button" data-filter="completed" class="filter-btn">
+            Completed
+          </button>
+          <button
+            type="button"
+            id="clear-completed"
+            class="text-gray-400 hover:text-white"
+          >
+            Clear Completed
+          </button>
+        </div>
+      </div>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>
